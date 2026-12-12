@@ -111,6 +111,7 @@ sits under **+**. The header nav stays in the markup as the fallback, and steps 
 **savanteML** (`savanteml.js`) is Savante running in the visitor's browser: browseML, bankML compiled to WebAssembly,
 downloads Bonsai-1.7B once (248 MB), verifies every byte against its pin, and puts a receipt on every answer. Both
 editions offer it ("this browser" in Ask's model bar), and nothing typed leaves the device.
+Why that engine is exact before it is fast is argued in [the bankML thesis](https://rage.pythai.net/bankml-thesis/).
 
 The **Cluster** room (`cluster.js`) lends that engine to distributed.mind: dmind at mindx.pythai.net, whole jobs, each
 answer receipt-checked and audited. What a browser gives is measured in **ITE** (dmind 1.7.0): one token through a
