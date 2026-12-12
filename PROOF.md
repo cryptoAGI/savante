@@ -2,7 +2,7 @@
 
 The digests of the sAGI skill and of every file in this repository that carries a proof: the office, its
 bound ledger, the artwork, the verdict records and the tools that check them. Written from the tree of the
-commit that adds this file, whose parent is `e1e66e8`. Every value here can be recomputed by anyone
+commit that adds this file, whose parent is `c5b1977`. Every value here can be recomputed by anyone
 holding a clone; none is taken on trust.
 
 ## Check it
@@ -64,7 +64,9 @@ under `image_candidate.named_by_operator`. The file is JPEG bytes under a `.png`
 |---|---|---:|---|---|
 | `space/README.md` | page file | 6,196 | `d5b9cb673a7aab4bbb27838eb4acf27fe330ba8efd247efd7a5512e5b76d6876` | `bafkreigvxhfwoot2vnf3wj4dr22kz4t74mylvdx5er7p26svcls3o3lioy` |
 | `space/Savante.prompt` | page file | 6,514 | `1ba5b0b5b19b2b58846589ff5021402611b7e3a61d481024ac33e7ccb40494a0` | `bafkreia3uwyllmm3fnmiizmj75iccqbgcg36hjq5jaicjlbt47glibeuua` |
-| `space/app.js` | the rooms' wiring (textContent only) | 51,440 | `65c79c04d55e425bd07e1d4c845fa994ec701f02cd27986bf049ca83eed1c753` | `bafkreidfy6oajvk6ijn5a7q5jscf7kmu5ryb6awne6mgx4cjzkb65uohkm` |
+| `space/answers.css` | the field, the windows and the overlays | 8,535 | `b005418b55c5f2d1b02f7ca1ff61c9e28b2c81f5553989e280912275527f2aa6` | `bafkreifqavaywvof6li3al34uh7wdspcrmwid5kvhge6faerej2ve7zkuy` |
+| `space/answers.js` | metrics, copy and keep under every answer | 5,703 | `2d2b33d915cfc52b40c645955b0253819cfd00bfe5ba3bc2ee006f73b776c7ab` | `bafkreibnfmz5sfopyuvubrsfsvnqeu4btt6qbp7fxi54f3qan5z3o5whvm` |
+| `space/app.js` | the rooms' wiring (textContent only) | 54,847 | `5e6957ce3122e00cffe507f3d9ccdf613b8a6992bf93b39270d9a4a9fef847e0` | `bafkreic6nfl44mjc4agp7zih6pm4zx3bhofgtev7sozze4gzusu756ch4a` |
 | `space/browseml-thread.js` | page file | 1,747 | `8af38a67e81d02ed98f1473426ffd6c97241161d5e2766c578af0b8b906c3b53` | `bafkreiek6ofgp2a5alwzr4khgqtp7vwjojarmhk6e5tmk6fpbofza3b3km` |
 | `space/browseml-wasi.js` | page file | 6,575 | `1f91566020e8255c3417086e676af8288a11908902bff027f87994406fb91cca` | `bafkreia7sflgaihievodifyinztwv6biriizbcicx7ycp6dzsrag7oi4zi` |
 | `space/browseml-worker.js` | page file | 7,222 | `39cdf331a06e87e31d8406491efc64492e21da48f83ca367ece4ddabfd56feb8` | `bafkreibzzxztdidoq7rr3bagjeppyzcjfyq5ushyhsrwp3he3wv72vx6xa` |
@@ -72,19 +74,24 @@ under `image_candidate.named_by_operator`. The file is JPEG bytes under a `.png`
 | `space/cluster.js` | page file | 18,937 | `ebf034ca1c259e55c2e1d2dad2158542ebdf0bd33325bfa7d9e313ca134b52b8` | `bafkreihl6a2muhbftzk4fyos3ljblbkc5ppqxuztew72pwpdcpfbgs2sxa` |
 | `space/faicey.css` | Faicey: the split face | 6,708 | `da3e239d94dff70a8d20ea209140a46463e609e29554d95642ad6467597d068b` | `bafkreig2hyrz3fg764fi2ihkeciubjdemptatyuvktmvmqvnmrtvs7igrm` |
 | `space/faicey.js` | Faicey: voaicey, oscilloscope mouth, camera eye, microphone ear | 17,674 | `61fd45e981add116530bfa4a5bb8bda43f8683d0c1cdc14131465fdd1985f58a` | `bafkreidb7vc6tann2elfgc72jjn3rpneh6dihugbzxaucmkgl7ortbpvri` |
+| `space/gfx/sagi-mark-192.png` | the sAGI mark, cropped from gfx/sAGIiNFT.jpeg | 53,544 | `9333e2db92f372eb617904fedd85e21542171e20b2510e28ebf390a303e10815` | `bafkreietgprnxextolvwc6ie73oylyqviilr4ifskehcr27tscrqhyiicu` |
+| `space/gfx/sagi-mark-512.png` | the sAGI mark, cropped from gfx/sAGIiNFT.jpeg | 231,879 | `8b26430fcb4836fe0a5b6b05faeac1ded2452ccdc32cfc2fc244cfaf801c108d` | `bafkreielezbq7s2ig37auw3lax5ovqo62jcsztodft6c7qsez6xyahaqru` |
 | `space/history.json` | page file | 2,931 | `1cc8f9bb85e469bdb250c0ef205d88b34f1aeb2430e6f51f125055ba1275aa60` | `bafkreia4zd43xbpeng63euga54qf3cftj4nowjbq432r6esqkw5be5nkma` |
-| `space/index.html` | the page: rooms and markup | 30,515 | `157f50fdf8b92ff7a5cc132585e77f4eef5565e6094b8c6dbca869f1278ab04b` | `bafkreiavp5ip36fzf732ltatewc6o72o55kwlzqjjogg3pfinhyspcvqjm` |
+| `space/index.html` | the page: rooms and markup | 32,372 | `3325259fe880509b9ebbecb0e7c88e1dba9db95b0eaa7add7111a2e4893795e1` | `bafkreibteusz72eakcnz5o7mwdt4rdq5xko3swyovj5n24irulsisn4v4e` |
+| `space/install.js` | sAGI installed in the browser | 4,395 | `5f689cef8fb99999706e14df56f0a51e2507393e2bbf754fbeb3db5a0ea2b185` | `bafkreic7ncoo7d5ztgmxa3qu35lpbji6eudtsprlx52u7pvt3nna5ivrqu` |
 | `space/interactive/README.md` | page file | 7,885 | `72d4da2f83c5d7bdf08a5d889a33d70227e795f89cb2a9776615460bfab9e792` | `bafkreids2tnc7a6f2667bcs5rcndhvyce7tzl6e4wkuxozqviyf7vophsi` |
 | `space/interactive/app.js` | page file | 61,528 | `fb3f4f8aba4c36c73f622011cae7756b080cc2da734534f70e3b12a052e258d4` | `bafkreih3h5hyvosmg3dt6yrachfoo5llbagmfwttiu2podr3ckqffysy2q` |
 | `space/interactive/index.html` | page file | 29,794 | `5edf3f830f3cdbb7cc560727f90c9808770e3cd3166a487c9834f46c14b344af` | `bafkreic6347ygdz43o34yvqhe74qzgaio4hdzuywnjehzgbu6rwbjm2ev4` |
 | `space/interactive/style.css` | page file | 15,958 | `1b6bb628702b3653670b059edde9b6fe0680368ceaafdff29a7db81673edfe46` | `bafkreia3no3cq4blgzjwocyft3o6tnx6a2adndhkv7p7fgt5xalhh3p6iy` |
 | `space/lineage.js` | the Lineage room: mindX's training lineage under review | 11,291 | `c202bc05662ee5bb2da20ea46406148c9d32f201ae647820b6813834d39885fd` | `bafkreigcak6akzro4w5s3iqoursamfemtuzpeanomr4cbnubha2nhgef7u` |
+| `space/manifest.webmanifest` | the app manifest | 430 | `0692323be3b053caf565db6239ea69b03b8e4ded2b71e279efd8e6da38e7a9c7` | `bafkreiagsizdxy5qkpfpkzo3mi46u2nqhohe33jlohrht36y43ndrz5jy4` |
 | `space/pythai.js` | page file | 3,990 | `dbee2f1d556837bb5f12c8fb432a576f75fb67500cc90b40c420c6341f23f017` | `bafkreig35yxr2vlig65v6ewi7nbsuv3pox5wouamzefubrbayy2b6i7qc4` |
 | `space/savante.js` | pure functions: integrity, verdict, Hub and PYTHAI readings | 14,104 | `db1a7e5e39f0863510f7ba84b36bc136af66e4d1726b5dfb159fb25adc182caf` | `bafkreig3dj7f4opqqy2rb552qszwxqjwv5tojulsnno7wfm7wjnnygbmv4` |
 | `space/savanteml.js` | page file | 4,745 | `9295c99a6f5da831fcfb20edd7a6c004e37b775b60d359ca7251ca4751b3a1b2` | `bafkreiessxezu325vay7z6za5xl2nqae4n5xow3a2nm4u4srzjdvdm5bwi` |
 | `space/serve.py` | lays the Space out and serves it locally | 6,866 | `597967c144d2c35f007b03ecd2813ecf0090cde5f3444de42285c028b5532f87` | `bafkreiczpft4crgsynpqa6yd5tjicpwpacim3zptirg6iiufyaulkuzpq4` |
 | `space/skills/huggingface/SKILL.md` | page file | 4,337 | `6bd22d8973b3933c603466b8b75ff1fe6d873188d710a048028d3c332b7f1da4` | `bafkreidl2iwys45tsm6gandgxc3v74p6nwdtdcgxccqeqaunhqzsw7y5uq` |
 | `space/style.css` | page file | 14,418 | `7d8c80d2fbdebd550c1db18e9cdf59f953afc74bb77c938ee20b4061cfee9bc0` | `bafkreid5rsanf666xvkqyhnrr2on6wpzkox4os5xpsjy5yqlibq473u3ya` |
+| `space/sw.js` | opens the installed page offline | 1,319 | `4e63c65229adce245c2ec5a84a9e284b1e9512b945020165d31399eb170d84a2` | `bafkreicompdfeknnzysfylwfvbfj4kcld2krfokfaiawluytthvrodmeui` |
 | `space/uiftabs.js` | page file | 5,525 | `8a1ffc914d1868a578e722056c5410f414103a1fb0d1e3d667f2b66bdfeec44b` | `bafkreiekd76jctiyncsxrzzcavwfiehucqiduh5q2hr5mz7swzv573wejm` |
 | `space/views/skill-landing.txt` | page file | 725 | `86b4b2650eaa06f11838bc83a1f6bb87a7fdde22edfb666eea13f4797636aca6` | `bafkreiegwszgkdvka3yrqof4qoq7no4hu7654ixn7ntg52qt6r4xmnvmuy` |
 | `space/views/skill-marketing.txt` | page file | 975 | `4335983244ddda413bf0671cb7d46b95be19412520f5f5e8676b44f11202b731` | `bafkreicdgwmderg53jatx4dhds35i24vxymucjja6x26qz3lityreavxge` |
