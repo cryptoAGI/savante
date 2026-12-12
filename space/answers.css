@@ -1,0 +1,68 @@
+/* The input field, the response windows, the answer tools and the overlays. Loaded after uif-space.css and style.css. */
+
+/* ── the input field: solid, edged, and lit while it is in use ── */
+#uif-root .ultimate-input-field { --uif-text: #f2f5ff; --uif-dim: #b4bfdf; --uif-accent: #e3b341; --uif-line: rgba(160,176,230,.42);
+  background: #141827; border: 2px solid rgba(227,179,65,.6); border-radius: 14px; box-shadow: 0 14px 44px rgba(0,0,0,.65); backdrop-filter: none; -webkit-backdrop-filter: none; min-height: 138px !important; }
+#uif-root .ultimate-input-field:focus-within { border-color: #f0c65a; box-shadow: 0 0 0 4px rgba(227,179,65,.18), 0 14px 44px rgba(0,0,0,.65); }
+#uif-root .ultimate-input-field.is-terminal { border-color: rgba(86,211,100,.6); }
+#uif-root .ultimate-textarea.text-mode { background: #05070e; color: #fff; border: 1px solid var(--uif-line); border-radius: 9px; font-size: 1rem; line-height: 1.45; padding: .55rem .8rem; }
+#uif-root .ultimate-textarea.text-mode::placeholder { color: #9ba7cc; opacity: 1; }
+#uif-root .ultimate-textarea:focus { box-shadow: none; border-color: #f0c65a; }
+#uif-root .uif-mode-toggle, #uif-root .uif-windows-toggle { color: #f2f5ff; background: #232a41; border-color: var(--uif-line); }
+#uif-root .uif-mode-toggle span { color: inherit; }
+body.uif-tabs #uif-root .uif-actionbar-items { gap: 3px; }
+body.uif-tabs #uif-root .uif-actionbar-items .uif-action { min-width: 26px; color: #f2f5ff; background: #232a41; border: 1px solid transparent; }
+#uif-root .uif-action:hover, #uif-root .uif-mode-toggle:hover, #uif-root .uif-windows-toggle:hover { background: #35405f; border-color: #e3b341; }
+#uif-root .uif-action-add { color: #f2f5ff; }
+#uif-root button:focus-visible { outline: 2px solid #f0c65a; outline-offset: 2px; }
+#uif-root .uif-send { width: 3.4rem; background: #e3b341; color: #14100a; border-color: #e3b341; opacity: 1; }
+#uif-root .uif-send:hover { background: #f5d06c; }
+#uif-root .uif-send:disabled { background: #3b3826; color: #cfc08c; border-color: rgba(227,179,65,.5); }
+#uif-root .bk-uif-pill { color: #e8edff; background: #0b0e19; border-color: var(--uif-line); }
+#uif-root .bk-uif-pill.ok { color: #7ee2a8; border-color: #2f9e62; } #uif-root .bk-uif-pill.bad { color: #ffb3ad; border-color: #d2544c; }
+/* the field floats at the foot of the window; app.js clearField() keeps room for it under the footer */
+body.uif-tabs .uifslot { min-height: 0; } header.top { background: #0a0a12; backdrop-filter: none; }
+
+/* ── the response windows ── */
+#uif-root .uif-output { background: #10131f; border: 2px solid rgba(160,176,230,.5); border-top: 4px solid var(--uif-color); border-radius: 14px; color: #eef2ff; box-shadow: 0 18px 50px rgba(0,0,0,.7); backdrop-filter: none; -webkit-backdrop-filter: none; }
+#uif-root .uif-output.is-active { border-color: var(--uif-color); }
+#uif-root .uif-output:not(.is-maximized):not(.uif-output-window) { min-width: min(480px, calc(100vw - 16px)); min-height: min(360px, calc(100vh - 24px)); }
+#uif-root .uif-output-header { background: #1a2033; border-bottom: 1px solid rgba(160,176,230,.35); border-radius: 10px 10px 0 0; padding: .4rem .5rem .4rem .7rem; }
+#uif-root .uif-output-buttons { gap: .3rem; }
+#uif-root .uif-output-buttons button { width: 2rem; height: 2rem; color: #f2f5ff; background: #2a3350; border: 1px solid rgba(160,176,230,.4); border-radius: 8px; padding: 0; font-size: .95rem; }
+#uif-root .uif-output-buttons button:hover { background: #3b4770; border-color: var(--uif-color); }
+#uif-root .uif-output-body { padding: .8rem; gap: .7rem; font-size: var(--uif-output-font, 15px); line-height: 1.55; }
+#uif-root .uif-msg { padding: .55rem .8rem; border-radius: 10px; }
+#uif-root .uif-msg-user { background: #2b3560; border: 1px solid #4a5a9c; color: #fff; }
+#uif-root .uif-msg-assistant { background: #191e2e; border: 1px solid rgba(160,176,230,.3); border-left: 3px solid #e3b341; }
+#uif-root .uif-msg-row { flex-wrap: wrap; align-items: center; gap: .35rem; max-width: 100%; align-self: stretch; }
+#uif-root .uif-msg-row > .uif-msg { flex: 1 0 100%; }
+#uif-root .uif-msg-keep { order: 2; opacity: 1; font-size: 0; } #uif-root .uif-msg-keep::after { content: "Keep"; font-size: .8125rem; margin-left: .4em; } #uif-root .uif-msg-keep.is-kept::after { content: "Kept"; margin-left: .4em; }
+.atools { order: 1; display: flex; flex-wrap: wrap; gap: .35rem; margin: .35rem 0; } .uif-msg-row .atools { margin: 0; }
+.atools button, #uif-root .uif-msg-keep { padding: .3rem .7rem; border: 1px solid rgba(160,176,230,.45); border-radius: 8px; background: #232a41; color: #eef2ff; font-size: .8125rem; line-height: 1.3; cursor: pointer; }
+.atools button:hover, #uif-root .uif-msg-keep:hover { border-color: #e3b341; background: #35405f; color: #fff; }
+.atools .ametrics { color: #f5d06c; border-color: rgba(227,179,65,.6); font-variant-numeric: tabular-nums; }
+#uif-root .uif-output-reply { padding: .55rem; gap: .45rem; background: #1a2033; border-top: 1px solid rgba(160,176,230,.35); border-radius: 0 0 10px 10px; }
+#uif-root .uif-output-reply-input { padding: .55rem .75rem; background: #05070e; color: #fff; border: 1px solid rgba(160,176,230,.55); border-radius: 9px; font-size: 1rem; }
+#uif-root .uif-output-reply-input::placeholder { color: #9ba7cc; opacity: 1; } #uif-root .uif-output-reply-input:focus { border-color: #f0c65a; outline: 2px solid rgba(240,198,90,.35); outline-offset: 0; }
+#uif-root .uif-output-reply button { width: 3rem; border-radius: 9px; background: #e3b341; color: #14100a; } #uif-root .uif-output-reply button:disabled { opacity: 1; background: #3b3826; color: #cfc08c; }
+
+/* ── the plain composer, when the field is not there ── */
+.composer textarea { background: #05070e; border: 2px solid rgba(227,179,65,.6); border-radius: 12px; padding: .7rem .9rem; font-size: 1rem; } .composer textarea::placeholder { color: #9ba7cc; opacity: 1; }
+.composer .primary:not(:disabled) { background: #e3b341; color: #14100a; border-color: #e3b341; }
+.msg .body { padding: .55rem .8rem; border: 1px solid rgba(160,176,230,.3); border-radius: 10px; background: #191e2e; } .msg.assistant .body { border-left: 3px solid #e3b341; } .msg.user .body { background: #2b3560; border-color: #4a5a9c; }
+
+/* ── overlays ── */
+dialog { width: min(720px, calc(100vw - 24px)); max-height: calc(100vh - 32px); overflow: auto; padding: 22px; background: #10131f; color: var(--text); border: 2px solid rgba(227,179,65,.65); border-radius: 16px; box-shadow: 0 30px 90px #000; }
+dialog::backdrop { background: rgba(4,5,12,.78); } dialog h2 { margin: 0 0 10px; color: var(--amber); font-size: 1.25rem; } dialog h3 { margin: 0 0 6px; font-size: .95rem; color: var(--text); }
+dialog ol { padding-left: 1.3rem; } dialog li { margin: 0 0 14px; } dialog progress { display: block; width: 100%; height: 10px; margin: 8px 0; accent-color: #e3b341; }
+.aquote { margin: 0 0 14px; padding-left: 12px; border-left: 3px solid #e3b341; overflow-wrap: anywhere; }
+.agrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 18px 26px; } .agrid section { padding: 0; }
+.agrid dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 3px 14px; margin: 0; font-size: .875rem; } .agrid dt { color: var(--text2); } .agrid dd { margin: 0; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; } .agrid .missing { color: var(--text2); } .agrid .good { color: var(--green); } .agrid .bad { color: var(--red); }
+.atime { margin: 0 0 18px; } .atime div { display: flex; gap: 2px; height: 14px; } .atime i { background: #58a6ff; border-radius: 4px; min-width: 3px; } .atime .w { background: #e3b341; } .atime figcaption { margin-top: 5px; font-size: .82rem; color: var(--text2); }
+dialog pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .8rem; } dialog summary { cursor: pointer; color: var(--text2); }
+a.button { display: inline-block; padding: 7px 12px; border: 1px solid var(--amber); border-radius: 8px; color: var(--amber); text-decoration: none; }
+
+/* ── the footer: sAGI, marked, and where to get it ── */
+footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px; padding-top: 16px; border-top: 1px solid var(--line); } footer p { margin: 0; flex: 1 1 320px; }
+.sagi { display: flex; align-items: center; gap: 12px; } .sagi img { border-radius: 12px; border: 1px solid rgba(227,179,65,.6); } .sagi a { display: block; margin-bottom: 6px; font-size: 1rem; }

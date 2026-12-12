@@ -125,6 +125,13 @@ copies show the pool, measure this browser, and link there.
 The build bundles (`uif-space.*` from ultimate-bankml-ui, `browseml*.wasm` and the model's FORK.json from bankML) are
 not canon: each Space holds its own copy, and the mirror sync never touches them.
 
+**Answers and installing.** Every answer has **Metrics**, **Copy** and **Keep** under it. Metrics opens an overlay with the
+tokens, the speed, the time to the first token, the model, the settings and the receipt; a number the engine did not give
+is shown as not reported (`space/answers.js`, `space/answers.css`). **Install sAGI in this browser**, in the footer beside
+the sAGI mark, downloads and verifies the savanteML model and adds the page to the device as an app that opens without a
+connection (`space/install.js`, `space/sw.js`, `space/manifest.webmanifest`). The mark, `space/gfx/sagi-mark-*.png`, is a
+crop of the cube in `gfx/sAGIiNFT.jpeg`.
+
 Serve either edition with `python3 space/serve.py [--edition interactive --bundles DIR]` (127.0.0.1:7864; `#faicey` and
 `#pythai` open a room directly). The mirror sync publishes each edition from the same layout function. The Gradio
 surface `ui.py` carries the same two rooms as tabs.

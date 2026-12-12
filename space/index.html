@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,6 +13,11 @@
 <link rel="stylesheet" href="uif-space.css">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="faicey.css">
+<link rel="stylesheet" href="answers.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="gfx/sagi-mark-192.png">
+<link rel="apple-touch-icon" href="gfx/sagi-mark-192.png">
+<meta name="theme-color" content="#0a0a12">
 </head>
 <body>
 <header class="top">
@@ -443,12 +448,36 @@ cd savante && python3 -m http.server 7872     # then open http://127.0.0.1:7872<
   </section>
 </main>
 
-<footer>Savante Knows. Knowledge Is What Survives Verification; Nothing Else Counts. ·
-  <a href="https://github.com/cryptoAGI/savante">cryptoAGI/savante</a> ·
-  <a href="https://github.com/cryptoAGI/sagi">cryptoAGI/sagi</a> · MIT</footer>
+<footer>
+  <p>Savante Knows. Knowledge Is What Survives Verification; Nothing Else Counts.<br>
+    MIT · <a href="https://github.com/cryptoAGI/savante" target="_blank" rel="noopener">cryptoAGI/savante</a></p>
+  <div class="sagi">
+    <img src="gfx/sagi-mark-192.png" alt="" width="52" height="52">
+    <div><a href="https://github.com/cryptoAGI/sagi" target="_blank" rel="noopener">cryptoAGI/sagi</a>
+      <button type="button" id="installopen" class="primary">Install sAGI in this browser</button></div>
+  </div>
+</footer>
+<dialog id="install" aria-labelledby="install-title">
+  <h2 id="install-title">sAGI in this browser</h2>
+  <p>Savante answers on your own processor, through browseML. Nothing you type leaves this device, there is no account,
+    and it keeps working without a connection.</p>
+  <ol>
+    <li><b>The model</b> <span id="im-state">…</span>
+      <progress id="im-bar" max="100" value="0" hidden></progress>
+      <div class="row"><button type="button" id="im-get" class="primary">Download and verify, 248 MB</button>
+        <button type="button" id="im-drop" hidden>Remove the model</button></div></li>
+    <li><b>The app</b> <span id="ia-state">…</span>
+      <div class="row"><button type="button" id="ia-get" class="primary" hidden>Add sAGI to your apps</button>
+        <a id="ia-tab" class="button" href="https://pythai-savante.static.hf.space/#install" target="_blank" rel="noopener" hidden>Open sAGI in its own tab</a></div></li>
+  </ol>
+  <p class="note">Bonsai-1.7B is small and has not been tested as a reviewer. Its answers are drafts, never findings.
+    It reads her whole charter before the first word, which can take a minute or two on an older computer.</p>
+  <form method="dialog" class="row"><button>Close</button></form>
+</dialog>
 <div id="uif-root"></div>
 <script src="uif-space.js"></script>
 <script type="module" src="app.js"></script>
+<script type="module" src="install.js"></script>
 <script type="module" src="faicey.js"></script>
 <script type="module" src="pythai.js"></script>
 <script type="module" src="lineage.js"></script>
