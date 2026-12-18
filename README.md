@@ -197,7 +197,7 @@ replicates the service into any repository, organization, or pipeline. See
 ## The measured economy
 
 Savante's doctrine is instrumented on-chain within the PYTHAI constellation:
-**SCIEN·TIFIC** tokenizes measured accuracy (with chronos.oracle attesting
+<a href="https://scientific.pythai.net">**SCIEN·TIFIC**</a> tokenizes measured accuracy (with chronos.oracle attesting
 time-truth), **LUV** measures the value of attention via proof of gesture,
 and **CP2048-QR** tiers security claims by evidence. Both tokens derive value
 from being priceless — value creates price, never the reverse. Verified value
@@ -253,7 +253,7 @@ set once. Whether the answer was right is a separate question, and the record an
 
 ## Provenance
 
-Authored within the mindX Gödel-machine project (Project Chimaiera) by
+Authored within the <a href="https://mindx.pythai.net">mindX</a> Gödel-machine project (Project Chimaiera) by
 [Professor Codephreak](https://github.com/Professor-Codephreak), software
 engineer and platform architect of the PYTHAI constellation. First verdict
 rendered 2026-07-26 — parsec-wallet production readiness:
